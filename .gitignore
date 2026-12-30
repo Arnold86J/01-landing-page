@@ -1,0 +1,14 @@
+# Dépendances
+node_modules/
+
+# Secrets et environnement
+.env
+.env.*
+
+# Logs
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
